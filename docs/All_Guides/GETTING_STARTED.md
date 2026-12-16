@@ -37,7 +37,7 @@ CppMT4 is not on a package registry. It builds with CMake, and the protobuf/gRPC
 
 Connecting to the MetaRPC endpoint (`mt4.mrpc.pro:443`) uses one of:
 
-1. **An API key** — create an account at [mrpc.pro/signup](https://mrpc.pro/signup), then generate a key under **API Keys** in the [portal](https://mrpc.pro/my). Pass it to the constructor (or set `MRPC_API_KEY`).
+1. **An API key** — create an account at [mrpc.pro/signup](https://mrpc.pro/signup?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_docs_signup&utm_content=cppmt4_en), then generate a key under **API Keys** in the [portal](https://mrpc.pro/my). Pass it to the constructor (or set `MRPC_API_KEY`).
 2. **TRIAL access** — leave the API key empty to use the shared trial gateway (fine for demo accounts and evaluation).
 
 ```cpp

@@ -8,7 +8,7 @@
 
 To reach the MetaRPC endpoint (`mt4.mrpc.pro:443`) you need either an API key or TRIAL access:
 
-1. Register at [mrpc.pro/signup](https://mrpc.pro/signup) and copy a key from [mrpc.pro/my](https://mrpc.pro/my), **or**
+1. Register at [mrpc.pro/signup](https://mrpc.pro/signup?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_docs_signup&utm_content=cppmt4_en) and copy a key from [mrpc.pro/my](https://mrpc.pro/my), **or**
 2. leave the key empty to use TRIAL access (fine for demo accounts).
 
 You'll also need **demo account credentials** — login, password, and the broker **server name** (e.g. `EGlobal-Demo`).
