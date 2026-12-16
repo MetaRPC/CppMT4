@@ -128,7 +128,7 @@ On Windows you can also use the helper script: `.\run.bat` (optionally `.\run.ba
 
 Connecting to MetaRPC production (`mt4.mrpc.pro:443`) uses one of:
 
-1. **Your API key** — sign up free at [https://mrpc.pro/signup](https://mrpc.pro/signup) and generate a key in the portal at [https://mrpc.pro/my](https://mrpc.pro/my) under **API Keys**.
+1. **Your API key** — sign up free at [https://mrpc.pro/signup](https://mrpc.pro/signup?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_readme_signup&utm_content=cppmt4_en) and generate a key in the portal at [https://mrpc.pro/my](https://mrpc.pro/my) under **API Keys**.
 2. **TRIAL access** — leave the key empty to use the shared trial gateway (fine for demo accounts and evaluation).
 
 The SDK reads the `MRPC_API_KEY` environment variable (falling back to `TRIAL`) and sends it as the `apikey` metadata header on every call. You can also pass the key to the layer constructor or set `api_key` in `config.json`.
